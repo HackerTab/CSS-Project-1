@@ -1,0 +1,41 @@
+body {
+    font-family: roboto;
+    background-color: rgb(170, 222, 235);
+}
+
+
+header a{
+    display: inline;
+    text-decoration: none;
+    text-align: justify;
+    padding: 50px;
+}
+
+table{
+    border-color: black;
+    text-align: center;
+}
+tr, td {
+    padding: 5px;
+}
+.photo {
+    width: 200px;
+    border: 1px;
+}
+.work{
+    width: 200px;
+}
+
+.container {
+    display: inline-flex;
+    justify-content: center;
+}
+.block2 {
+    margin-top: 5px;
+    padding-left: 20px;
+    
+}
+
+.contact{
+    background-color: aqua;
+}

@@ -1,6 +1,6 @@
 body {
     font-family: roboto;
-    background-color: rgb(170, 222, 235);
+    background-color: rgb(203, 230, 236);
 }
 
 
@@ -22,10 +22,6 @@ tr, td {
     width: 200px;
     border: 1px;
 }
-.work{
-    width: 200px;
-}
-
 .container {
     display: inline-flex;
     justify-content: center;
@@ -36,6 +32,43 @@ tr, td {
     
 }
 
-.contact{
-    background-color: aqua;
+#contact input ,textarea{
+    background-color: rgb(52, 255, 221);
+    width: 40%;
+    border-width: 0.1px;
+    padding: 10px;
+}
+
+.nav, a{
+    color: black;
+    font-size: larger;
+}
+.nav, a:hover{
+    color: white;
+    transition-duration: 0.2s;
+}
+.nav, a:active{
+    color: rgb(7, 88, 155);
+}
+
+#home{
+    color: darkslategrey;
+}
+#certifications{
+    background-color: bisque;
+    padding: 10px;
+}
+
+#certifications td, tr, th{
+    padding: 10px;
+}
+
+#languages{
+    background-color: rgb(64, 109, 194);
+    color: white;
+    padding: 10px;
+}
+
+#languages td, tr, th{
+    padding: 10px;
 }

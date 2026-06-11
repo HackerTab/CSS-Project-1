@@ -1,165 +1,231 @@
 <!DOCTYPE html>
-
-<!--
-at the time of making this, the  "example" site which should have been provided 
-to see what the structure of the website should look like, and also to replicate
-some of it, had not been provided yet, which means that I have no reference.
-So this is purely
--->
-
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abderrahmene Tabeti | Cybersecurity Portfolio</title>
+    <meta name="description" content="Portfolio of Abderrahmene Tabeti - Cybersecurity Enthusiast, IT Auditor & Penetration Testing Student.">
     <link rel="stylesheet" href="styles.css">
-    <title>HTML Basics Checkpoint number 1</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
+
     <header>
-        <nav>
-        <!-- I put everything in <a> tags so that it links to each section -->
-            <a href="#home">home</a>
-            <a href="#about">about</a>
-            <a href="#work" style="width: 200px;">work</a>
-            <a href="#resume">resume</a>
-            <a href="#contact">contact</a>
-        </nav>
-    </header>
-    
-    <main>
-        <!--- This is the Home section -->
-        <div>
-            <section id="home">
-                <h1>Home</h1>
-                <p>
-                    Welcome to my portfolio website. <br>
-                    This is the first HTML project.
-                </p>
-            </section>
-            <!-- This is the About Section -->
-            <section id="about">
-                <div class="container">
-                    <div class="block1">
-                        <H1>About me</H1>
-                        <p>
-                            My name is Tabeti Abderrahmene Anes, and I am a 17 year old IT passionate.<br> 
-                            I have been studying IT and Cybersecurity for some time now,
-                            And now I am studying this Master's degree to broaden my knowledge in web 
-                            development and computer science.
-                        </p>
-                    </div>
-                    <div class="block2">
-                        <img src="Me.jpg" class="photo">
-                    </div>
-                    
-                </div>
-                </section>
-            <section id="work">
-                <H1>Work</H1>
-                <p>
-                    I don't have any work experience, as I am only 17 years old, and so I
-                    am focusing on my studies.
-                </p>
-            </section>
-
-
-            <!--
-            The resume section includes my certifications, as well as my education.
-            -->
-
-            <section id="resume">
-                <H1>Resume</H1>
-                <p>
-                    I have a couple cybersecurity certifications including the Comptia security+, CompTIA CySa+, <br> 
-                    IRCA ISO 27001:2022 Lead auditor, as well as some IT certifications such as the Microsoft Azure AZ-900 and SC-900.
-                    <br>
-                    I just got my Baccalaureate degree this year, and I have around 90 credits at the university of the people.
-                    <br>
-                    I also speak english, french and arabic.
-                </p>
-                <h2>Certifications:</h2>
-                <table border="1" id="certifications">
-                    <tr>
-                        <th>Certification</th>
-                        <th>Year</th>
-                    </tr>
-                    <tr>
-                        <td>CompTIA Security+</td>
-                        <td>2023</td>
-                    </tr>
-                    <tr>
-                        <td>CompTIA CySa+</td>
-                        <td>2024</td>
-                    </tr>
-                    <tr>
-                        <td>Microsoft Azure AZ-900</td>
-                        <td>2024</td>
-                    </tr>
-                    <tr>
-                        <td>Microsoft Azure SC-900</td>
-                        <td>2024</td>
-                    </tr>
-                </table>
-
-                <h2>Languages:</h2>
-                <table border="1" id="languages">
-                    <tr>
-                        <th>Language</th>
-                        <th>Level of proficiency (1-5)
-                    </tr>
-                    <tr>
-                        <!--
-                        I am Algerian, so my native language is arabic
-                        -->
-                        <td>Arabic</td>
-                        <td>5</td>
-                    </tr>
-                    <tr>
-                        <!--
-                       According to the EF SET and TOEFL exams, I have an english level
-                       of C2, so I'm fluent in english.
-                        -->
-                        <td>English</td>
-                        <td>5</td>
-                    </tr>
-                    <tr>
-                        <!--
-                        French is one of our country's official languages, and I have
-                        been using it since I was a kid, whether when watching tv, youtube,
-                        reading books, or in my everyday life.
-                        -->
-                        <td>French</td>
-                        <td>5</td>
-                    </tr>
-                        
-                    <tr>
-                        <!--
-                        I tried to learn spanish a while ago, so my spanish level is very very low, 
-                        i can only say the basics.
-                        -->
-                        <td>Spanish</td>
-                        <td>1</td>
-                    </tr>
-                    </tr>
-                </table>
-            
-            </section>
-            
-            <section id="contact">
-                <h1>Contact me</h1>
-                <form>
-                    <input name="email" type="email" placeholder="example@email.com"> <br>
-                    <input name="FirstName" type="text" placeholder="First name"> <br>
-                    <input name="LastName" type="text" placeholder="Last name"> <br>
-                    <textarea placeholder="type your message here" name="message" cols="50" rows="10"></textarea>
-                    <br>
-                    <button type="submit">Submit</button>
-                </form>
-            </section>
+        <div class="container nav">
+            <a href="#" class="logo">A.TABETI</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#certifications">Credentials</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
         </div>
+    </header>
 
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <span class="badge">Available for SecOps & Auditing</span>
+                <h1>Cybersecurity <br>Architect & Auditor</h1>
+                <p>Motivated, organized and detail-oriented IT enthusiast, passionate about Cybersecurity, information security and penetration testing. Currently pursuing advanced degrees in applied Cybersecurity.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Get in touch</a>
+                    <a href="#projects" class="btn btn-secondary">View my labs</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container about-grid">
+                <div class="about-image glass">
+                    <img src="Me.jpg" alt="Abderrahmene Tabeti" onerror="this.src='https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800'">
+                </div>
+                <div class="about-info">
+                    <div class="section-header">
+                        <h2>About Me</h2>
+                        <div class="accent-line"></div>
+                    </div>
+                    <p>I am Abderrahmene Tabeti, an organized and detail-oriented IT enthusiast based in Oran, Algeria. My passion lies at the intersection of information security and system resilience.</p>
+                    <br>
+                    <p>With a foundation in Computer Science and an extensive list of industry certifications, I focus on identifying vulnerabilities, conducting audits, and building secure infrastructures. Always eager to master new technologies, I am currently a student at the SANS Technology Institute.</p>
+                    
+                    <div style="margin-top: 2rem;">
+                        <h3>Core Mastery</h3>
+                        <div class="skills-container" style="margin-top: 1rem;">
+                            <span class="skill-tag">SOC Analytics</span>
+                            <span class="skill-tag">SIEMs</span>
+                            <span class="skill-tag">Auditing</span>
+                            <span class="skill-tag">Vulnerability Assessment</span>
+                            <span class="skill-tag">Incident Response</span>
+                            <span class="skill-tag">Pentesting</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Active Directory</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" style="background: rgba(255,255,255,0.01);">
+            <div class="container text-center">
+                <div class="section-header" style="text-align: center;">
+                    <h2>Academic Journey</h2>
+                    <div class="accent-line" style="margin: 0 auto;"></div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025 - Present</span>
+                        <div class="timeline-content">
+                            <h3>MSc in Cloud Computing & Cybersecurity</h3>
+                            <p>Woolf - GMC School of Technology</p>
+                            <small>Specializing in Software Engineering and Security Architecture.</small>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025 - Present</span>
+                        <div class="timeline-content">
+                            <h3>BEng in Automobile Systems</h3>
+                            <p>University of Sciences and Technology Oran (USTO)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2024 - 2025</span>
+                        <div class="timeline-content">
+                            <h3>BSc in Computer Science</h3>
+                            <p>University of the People</p>
+                            <small>90 Credits completed with a GPA of 3.78.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Professional Credentials</h2>
+                    <p style="color: var(--text-secondary);">Validated expertise across cybersecurity, cloud, and auditing frameworks.</p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="grid grid-3">
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">ISO/IEC</span>
+                        <h3>27001:2022 Lead Auditor</h3>
+                        <p>Certified by IRCA. Expertise in information security management system (ISMS) auditing.</p>
+                    </div>
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">CompTIA</span>
+                        <h3>CySA+ (Cybersecurity Analyst)</h3>
+                        <p>Specialization in behavior-based security analytics and incident response.</p>
+                    </div>
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">CompTIA</span>
+                        <h3>Security+</h3>
+                        <p>Foundational security concepts, network defense, and risk management.</p>
+                    </div>
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">Cisco</span>
+                        <h3>Ethical Hacker</h3>
+                        <p>Certified proficiency in offensive security tactics and mitigation strategies.</p>
+                    </div>
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">Microsoft</span>
+                        <h3>Azure AI-900 & SC-900</h3>
+                        <p>Cloud fundamentals and Security, Compliance, and Identity (SCI).</p>
+                    </div>
+                    <div class="card glass">
+                        <span style="color: var(--accent-color); font-weight: bold;">Google</span>
+                        <h3>Cybersecurity Certificate</h3>
+                        <p>End-to-end security analysis tools including Linux, SQL, and Python.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" style="background: rgba(255,255,255,0.01);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Technical Labs & Projects</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="grid grid-3">
+                    <div class="card glass">
+                        <h3>Active Directory Infrastructure</h3>
+                        <p>Deployed a complex AD environment including Domain Controllers, users, and GPOs in a virtualized lab.</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>Network Intrusion Simulation</h3>
+                        <p>Conducted full-cycle intrusion tests using Metasploit and Nmap on simulated corporate networks (HTB Academy).</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>Credential Recovery Lab</h3>
+                        <p>Utilized Hashcat and JohnTheRipper to demonstrate password cracking techniques and defense mitigation.</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>Simulated Lateral Movement</h3>
+                        <p>Implemented Mimikatz techniques within an AD lab to test detection capabilities against credential dumping.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages & Contact -->
+        <section id="contact">
+            <div class="container">
+                <div class="about-grid">
+                    <div>
+                        <h2>Let's Connect</h2>
+                        <div class="accent-line" style="margin-bottom: 2rem;"></div>
+                        <p>Looking for a security analyst or IT auditor for your next project?</p>
+                        <br>
+                        <ul style="list-style: none; color: var(--text-secondary);">
+                            <li><strong>Email:</strong> tabeti.abderrahmane@gmail.com</li>
+                            <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/abderrahmene-tabeti" style="color: var(--accent-color); text-decoration: none;">linkedin.com/in/abderrahmene-tabeti</a></li>
+                            <li><strong>Location:</strong> Bir El djir, Oran, Algeria</li>
+                        </ul>
+                        <br>
+                        <h3>Fluency</h3>
+                        <div class="skills-container" style="margin-top: 1rem;">
+                            <span class="skill-tag">Arabic (Native)</span>
+                            <span class="skill-tag">English (Fluent)</span>
+                            <span class="skill-tag">French (Fluent)</span>
+                        </div>
+                    </div>
+                    <form class="contact-form glass">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" placeholder="How can I help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>Abderrahmene Anes Tabeti, Oran, Algeria, 2025</p>
+        <div class="container">
+            <p>&copy; 2025 Abderrahmene Tabeti.</p>
+        </div>
     </footer>
+
 </body>
 </html>
